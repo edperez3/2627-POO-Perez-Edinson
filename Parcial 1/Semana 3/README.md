@@ -1,6 +1,6 @@
 # Semana 3: Programación tradicional y POO
 
-**Estudiante:** Edinson Pérez
+**Estudiante:** Edinson Gonzalo Pérez Castillo
 
 ## Descripción
 
